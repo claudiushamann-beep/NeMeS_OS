@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/NeMeS_OS.Core/NeMeS_OS.Core.csproj" />
+    <Project Path="src/NeMeS_OS.Host/NeMeS_OS.Host.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/">
+    <Project Path="src/Modules/NeMeS_OS.Module.Sample/NeMeS_OS.Module.Sample.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/NeMeS_OS.Core.Tests/NeMeS_OS.Core.Tests.csproj" />
+  </Folder>
+</Solution>
