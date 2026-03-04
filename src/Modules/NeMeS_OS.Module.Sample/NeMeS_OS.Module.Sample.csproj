@@ -13,7 +13,18 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\..\NeMeS_OS.Core\NeMeS_OS.Core.csproj" />
+    <ProjectReference Include="..\..\NeMeS_OS.Core\NeMeS_OS.Core.csproj">
+      <Private>false</Private>
+      <ExcludeAssets>runtime</ExcludeAssets>
+    </ProjectReference>
   </ItemGroup>
+
+  <Target Name="CopyToHostModules" AfterTargets="Build">
+    <PropertyGroup>
+      <HostOutputDir>$(SolutionDir)src\NeMeS_OS.Host\bin\$(Configuration)\$(TargetFramework)\modules\$(AssemblyName)\</HostOutputDir>
+    </PropertyGroup>
+    <MakeDir Directories="$(HostOutputDir)" />
+    <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(HostOutputDir)" SkipUnchangedFiles="true" />
+  </Target>
 
 </Project>
